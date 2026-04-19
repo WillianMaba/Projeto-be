@@ -1,0 +1,116 @@
+/* RESET BÁSICO */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, sans-serif;
+}
+
+/* TEXTOS RESPONSIVOS */
+h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    color: black;
+    text-align: center;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    color: black;
+    text-align: center;
+}
+
+h3 {
+    font-size: clamp(1rem, 3vw, 1.3rem);
+    text-align: center;
+}
+
+/* MENU */
+ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+    margin: 0;
+    list-style: none;
+    background-color: white;
+}
+
+li {
+    margin: 0;
+}
+
+a {
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* CONTAINERS */
+.imagens,
+.texto{
+    max-width: 900px;
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+    box-shadow: 5px 3px 8px rgba(0,0,0,0.2);
+}
+
+/* IMAGENS */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
+
+/* BACKGROUNDS */
+body.background_index {
+    background-image: url(background_index.jpg);
+}
+
+body.background_nós {
+    background-image: url(background_about.jpg);
+}
+
+body.background_pictures {
+    background-image: url(background_pictures.jpg);
+}
+
+
+
+/* AJUSTES MOBILE */
+@media (max-width: 768px) {
+
+    body {
+        min-height: auto;
+    }
+
+    h1 {
+        margin: 20px;
+    }
+
+    h2 {
+        margin: 20px;
+    }
+
+
+    ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
